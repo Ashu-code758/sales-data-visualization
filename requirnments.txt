@@ -1,0 +1,8 @@
+## How to Run
+1. Clone the repository
+2. Install the required libraries
+3. Open the Jupyter Notebook
+4. Run all cells to reproduce the analysis
+
+## Author
+Ashutosh Kumar
